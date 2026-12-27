@@ -1,0 +1,234 @@
+{
+  "username": "HxGalaxy-offical",
+  "name": "HAIRA",
+  "role": "BCA Student building Java and web projects",
+  "location": "Trichy, India",
+  "photo": {
+    "file": "profile/photo.jpg",
+    "crop": {
+      "x": 385,
+      "y": 50,
+      "size": 600
+    },
+    "backgroundTolerance": 62
+  },
+  "about": [
+    {
+      "message": "build: my GitHub profile out of tiny squares",
+      "date": "today"
+    },
+    {
+      "message": "learn: Java, JDBC and Spring Boot",
+      "date": "this week"
+    },
+    {
+      "message": "ship: Smart Bus Navigator, in Tamil and English",
+      "date": "2026"
+    },
+    {
+      "message": "init: started my BCA",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    "Java",
+    "Spring Boot",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "Express.js",
+    "MySQL",
+    "MongoDB",
+    "HTML5",
+    "CSS",
+    "Angular",
+    "Python",
+    "Django",
+    "Flask",
+    "Hugging Face",
+    "Git"
+  ],
+  "projects": [
+    {
+      "name": "JobTrack",
+      "link": "https://github.com/HxGalaxy-offical/jobtrack",
+      "description": "Tracks job applications with a Spring Boot REST API and MySQL.",
+      "language": "Java",
+      "tags": [
+        "Spring Boot",
+        "MySQL",
+        "REST"
+      ]
+    },
+    {
+      "name": "Student Management",
+      "link": "",
+      "description": "Student records system built with Java, JDBC and MySQL.",
+      "language": "Java",
+      "tags": [
+        "JDBC",
+        "MySQL"
+      ]
+    },
+    {
+      "name": "Chat with your PDF",
+      "link": "https://github.com/HxGalaxy-offical/chat-with-pdf",
+      "description": "Ask questions about a PDF and get answers from its content, using RAG and Groq.",
+      "language": "JavaScript",
+      "tags": [
+        "Node.js",
+        "Express",
+        "RAG"
+      ]
+    },
+    {
+      "name": "YouTube Learning Summary",
+      "link": "https://github.com/HxGalaxy-offical/yt-summary-rag",
+      "description": "Chrome extension that summarizes YouTube videos and answers questions.",
+      "language": "JavaScript",
+      "tags": [
+        "Chrome MV3",
+        "RAG",
+        "Groq API"
+      ]
+    },
+    {
+      "name": "MediKey",
+      "link": "https://github.com/HxGalaxy-offical/MediKey",
+      "description": "Manages medicine records and stock, with user login.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Express",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Vehicle Parking System",
+      "link": "https://github.com/HxGalaxy-offical/Vehicle-parking-system",
+      "description": "Manages parking records: add, view, edit and delete.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Express",
+        "MongoDB"
+      ]
+    },
+    {
+      "name": "Shiksha Setu",
+      "link": "https://github.com/HxGalaxy-offical/Shiksha-Setu-SIH26239",
+      "description": "Prototype of a one-window scholarship portal for ST students.",
+      "language": "HTML",
+      "tags": [
+        "SIH 2026",
+        "prototype"
+      ]
+    },
+    {
+      "name": "Sentiment Dashboard",
+      "link": "https://github.com/HxGalaxy-offical/sentiment-dashboard",
+      "description": "Dashboard for exploring product review sentiment with charts.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "Recharts",
+        "Vite"
+      ]
+    },
+    {
+      "name": "Smart Bus Navigator",
+      "link": "",
+      "description": "Helps riders find the right platform at unfamiliar bus stands.",
+      "language": "JavaScript",
+      "tags": [
+        "React",
+        "offline",
+        "Tamil + English"
+      ]
+    },
+    {
+      "name": "Portfolio Website",
+      "link": "https://github.com/HxGalaxy-offical/haira-portfolio-",
+      "description": "My skills, projects, experience and certificates.",
+      "language": "HTML",
+      "tags": [
+        "CSS",
+        "JavaScript"
+      ]
+    },
+    {
+      "name": "IMDb Rating Scraper",
+      "link": "",
+      "description": "Collects IMDb movie ratings with Selenium and pandas.",
+      "language": "Python",
+      "tags": [
+        "Selenium",
+        "pandas"
+      ]
+    },
+    {
+      "name": "Crypto Price Tracker",
+      "link": "",
+      "description": "Scrapes live cryptocurrency prices from CoinMarketCap.",
+      "language": "Python",
+      "tags": [
+        "Selenium",
+        "scraping"
+      ]
+    },
+    {
+      "name": "Udemy Clone",
+      "link": "https://github.com/HxGalaxy-offical/Udemy-clone",
+      "description": "A responsive Udemy interface clone.",
+      "language": "HTML",
+      "tags": [
+        "CSS",
+        "responsive"
+      ]
+    },
+    {
+      "name": "LinkedIn Profile Audit",
+      "link": "https://github.com/HxGalaxy-offical/LinkedIn_Project-",
+      "description": "Landing page for a LinkedIn profile review service.",
+      "language": "HTML",
+      "tags": [
+        "landing page"
+      ]
+    }
+  ],
+  "links": {
+    "github": "https://github.com/HxGalaxy-offical",
+    "linkedin": "https://www.linkedin.com/in/haira-m-a-k-3885a2393/",
+    "email": "hairahaira504@gmail.com"
+  },
+  "colors": {
+    "light": {
+      "card": "#F8F5FF",
+      "border": "#E0D4F7",
+      "text": "#22133D",
+      "muted": "#6E5F8C",
+      "squares": [
+        "#EDE6FC",
+        "#D6C4F8",
+        "#B795F2",
+        "#8B5CF6",
+        "#5B21B6"
+      ]
+    },
+    "dark": {
+      "card": "#130D20",
+      "border": "#2C2045",
+      "text": "#F6F2FF",
+      "muted": "#A898C6",
+      "squares": [
+        "#211738",
+        "#43267F",
+        "#6236B5",
+        "#8B5CF6",
+        "#C4A7FF"
+      ]
+    }
+  },
+  "languageFirst": "Java",
+  "publicRepos": 13
+}

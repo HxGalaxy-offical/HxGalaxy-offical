@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="90" viewBox="0 0 1280 90" role="img" aria-label="Projects"><title>Projects</title><style>@font-face{font-family:JBM;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAR4ABAAAAAACJgAAAQdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhwoBmA/U1RBVEwAXBEICoVohGwLGAABNgIkAywEIAWERgcgDAcb8AbIngU5GTUvUfOzvmWFj7mzB0Uu6Hj4/zWr+36lc5KqASJwZJGWyCN5Rjtql13D/z/3u9sXV9TkTRwRzx4qnVAIkdA4NCWY3bXmpZpQIhC9POHiBgATjTDzAKT7iWvqR/KDrFJkNONRtlXR39uDrG1ASTCKSB4VDp92b8MR0hRk90Au400EGgGSJJSEsqoQyHXih81q7R4GtRI0AIFcH0k4+NR6aGFdACO0WV5K6/D31JAupXUAFgbjYwsUxjSARJWpH/7iBTMAfGSZ9az2f0NWG4O6Afb079+T+qSf0I1CCBUJreDoBT9LUusY9p9a4LCmQitymZCiGUAgQZTTe6R1AOkPkJChFZlAK3LzgCYqkrJlliAM0XoDssDqNxpe9rSnPOa+uwlmJETr4wsUoA3QCI+IPknhPQhDakAlcU00rnbpoG3SokmbwTZ9UVNc/vZbF775Js9TlqS/jotf8YLtt999F6Hvv6/ptlr71Gf5pS+48KUQ/ryrrlURyH1Lo0ry447ujT3N7aJrV2PjdJDl0bh04Zu8tXkm1xpg0u2DsmoKxbSTugR5lTv1EHTRPXy7cH7IhD8YM5p2BbasR+Gxd/L80luxt0ePLD2YN1bMUzkLC3C/PF0oCgcvfRAXPywuv+/Ce4t/ujlUVrXc3FSN2LKOTffNmVE/RcXfxZuQW51DFVfMN97OHD8XGqXb7TH4xoNMIb/wYeTdyMcR+ULmAb5xj4Hs6hyypHy+4Xb6uHmypLWF4O60NJSq3C3LrGb3DHN2h23NwYrp0tKDCscnZvmrp26PGCm4+/XUJL5ra42ArMocorh8vvF6hmtkIq1tiCYbbgAU5AoLW1yPRoUFGyXXozZhts8mHeqbsDjTO4H4hfRZ1xI6v6CjZByclambU8WtoQPPfzI79yMUOH5hZnWzfm1HZw85jJLT/IBs1kHitWcySwj6vSOtmu2GTd1d/dw4A9TS8bEe8/3xu4+fe/zr4x9dXPRwXNbFPm/dI299vNdIfShQlm8ENaxoaPyYLWBIY0qbJrff1zTp/0qWPYKfv3rpMeH4n774503SNd3JalGWQPDbgmkdIP5QHcGki7QOJiWwB21FB80JOAs2/VIW8JNA4aaK15THiWUSGH1JJkpVvBcSaejkS5o08Z00M8mLtGQQQVqjg2FJ2QCZWkEjXaRlFW2kTTWSc6EZLVYQ8RYIOqxbwKEtaSTiLBuD0EiUdZ2QdY1WLaAJ1vQQCUQ5BiGkDZwFq0Yhq9bQGl9hhXIVKlDQPxAWdIQLe7iqhHY1qpq9OFP5jPlNRJIdq3s0rxXMp/OFDRcAVM2aI/1WA4aBLPWNNNigGIpotZU7PeZC6yRrKuXJQ6IhfxsW5Voi4uXNUGvefnMZZEzDGkYhENhvRcNe6SoAAA==) format("woff2")}text{font-family:JBM,monospace;white-space:pre;font-variant-ligatures:none}
+.pop,.flip,.drop,.fade,.grow,.noise,.light,.sweep,.draw{animation:12s ease-out infinite backwards;transform-box:fill-box;transform-origin:center}
+.pop{animation-name:pop}.flip{animation-name:flip}.drop{animation-name:drop}.fade{animation-name:fade}
+.grow{animation-name:grow;transform-origin:left}.noise{animation-name:noise}.light{animation-name:light}
+.sweep{animation-name:sweep;animation-timing-function:linear}.draw{animation-name:draw;animation-timing-function:linear}
+@keyframes pop{0%{opacity:0;transform:scale(.2)}4%{opacity:1;transform:scale(1.15)}6%,90%{opacity:1;transform:scale(1)}94%,100%{opacity:0;transform:scale(.2)}}
+@keyframes flip{0%{opacity:0;transform:scaleX(0)}5%,90%{opacity:1;transform:scaleX(1)}94%,100%{opacity:0;transform:scaleX(0)}}
+@keyframes drop{0%{opacity:0;transform:translateY(-70px)}5%{opacity:1;transform:translateY(4px)}7%,90%{opacity:1;transform:translateY(0)}94%,100%{opacity:0;transform:translateY(0)}}
+@keyframes fade{0%{opacity:0}5%,90%{opacity:1}94%,100%{opacity:0}}
+@keyframes grow{0%{transform:scaleX(0)}30%,90%{transform:scaleX(1)}94%,100%{transform:scaleX(0)}}
+@keyframes noise{0%,8%{opacity:1}16%,92%{opacity:0}100%{opacity:1}}
+@keyframes light{0%{opacity:0;transform:scale(.2)}3%{opacity:1;transform:scale(1.35)}6%,90%{opacity:1;transform:scale(1)}94%,100%{opacity:0}}
+@keyframes sweep{0%{transform:translateX(0);opacity:0}2%{opacity:1}22%{opacity:1}24%,100%{transform:translateX(900px);opacity:0}}
+@keyframes draw{0%{transform:scaleY(0)}18%,90%{transform:scaleY(1)}94%,100%{transform:scaleY(0)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<rect x="1" y="1" width="1278" height="88" rx="14" fill="#F8F5FF" stroke="#E0D4F7" stroke-width="2"/>
+<rect x="32" y="37" width="16" height="16" rx="3.2" fill="#8B5CF6"/>
+<text x="60" y="54" font-size="24" font-weight="700" fill="#22133D" text-anchor="start">Projects</text>
+<rect x="720" y="36" width="18" height="18" rx="3.6" fill="#D6C4F8" class="pop" style="animation-delay:0s"/>
+<rect x="742" y="36" width="18" height="18" rx="3.6" fill="#B795F2" class="pop" style="animation-delay:0.07s"/>
+<rect x="764" y="36" width="18" height="18" rx="3.6" fill="#8B5CF6" class="pop" style="animation-delay:0.14s"/>
+<rect x="786" y="36" width="18" height="18" rx="3.6" fill="#5B21B6" class="pop" style="animation-delay:0.21s"/>
+<rect x="808" y="36" width="18" height="18" rx="3.6" fill="#D6C4F8" class="pop" style="animation-delay:0.28s"/>
+<rect x="830" y="36" width="18" height="18" rx="3.6" fill="#B795F2" class="pop" style="animation-delay:0.35s"/>
+<rect x="852" y="36" width="18" height="18" rx="3.6" fill="#8B5CF6" class="pop" style="animation-delay:0.42s"/>
+<rect x="874" y="36" width="18" height="18" rx="3.6" fill="#5B21B6" class="pop" style="animation-delay:0.49s"/>
+<rect x="896" y="36" width="18" height="18" rx="3.6" fill="#D6C4F8" class="pop" style="animation-delay:0.56s"/>
+<rect x="918" y="36" width="18" height="18" rx="3.6" fill="#B795F2" class="pop" style="animation-delay:0.63s"/>
+<rect x="940" y="36" width="18" height="18" rx="3.6" fill="#8B5CF6" class="pop" style="animation-delay:0.7s"/>
+<rect x="962" y="36" width="18" height="18" rx="3.6" fill="#5B21B6" class="pop" style="animation-delay:0.77s"/>
+<rect x="984" y="36" width="18" height="18" rx="3.6" fill="#D6C4F8" class="pop" style="animation-delay:0.84s"/>
+<rect x="1006" y="36" width="18" height="18" rx="3.6" fill="#B795F2" class="pop" style="animation-delay:0.91s"/>
+<rect x="1028" y="36" width="18" height="18" rx="3.6" fill="#8B5CF6" class="pop" style="animation-delay:0.98s"/>
+<rect x="1050" y="36" width="18" height="18" rx="3.6" fill="#5B21B6" class="pop" style="animation-delay:1.05s"/>
+<rect x="1072" y="36" width="18" height="18" rx="3.6" fill="#D6C4F8" class="pop" style="animation-delay:1.12s"/>
+<rect x="1094" y="36" width="18" height="18" rx="3.6" fill="#B795F2" class="pop" style="animation-delay:1.19s"/>
+<rect x="1116" y="36" width="18" height="18" rx="3.6" fill="#8B5CF6" class="pop" style="animation-delay:1.26s"/>
+<rect x="1138" y="36" width="18" height="18" rx="3.6" fill="#5B21B6" class="pop" style="animation-delay:1.33s"/>
+<rect x="1160" y="36" width="18" height="18" rx="3.6" fill="#D6C4F8" class="pop" style="animation-delay:1.4s"/>
+<rect x="1182" y="36" width="18" height="18" rx="3.6" fill="#B795F2" class="pop" style="animation-delay:1.47s"/>
+<rect x="1204" y="36" width="18" height="18" rx="3.6" fill="#8B5CF6" class="pop" style="animation-delay:1.54s"/>
+<rect x="1226" y="36" width="18" height="18" rx="3.6" fill="#5B21B6" class="pop" style="animation-delay:1.61s"/>
+</svg>
